@@ -1,0 +1,38 @@
+Sarah Williams
+DevOps Engineer
+sarah.williams@email.com | (555) 321-0987 | Denver, CO
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 6+ years of experience in cloud infrastructure and automation. 
+Expert in AWS, Kubernetes, and infrastructure as code.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS, Azure, Google Cloud Platform
+Containerization: Docker, Kubernetes, Docker Swarm
+Infrastructure as Code: Terraform, CloudFormation, Ansible
+CI/CD: Jenkins, GitLab CI, GitHub Actions, Azure DevOps
+Monitoring: Prometheus, Grafana, ELK Stack, CloudWatch
+Scripting: Python, Bash, PowerShell
+
+WORK EXPERIENCE
+
+Senior DevOps Engineer | CloudScale Corp | 2022 - Present
+- Designed and implemented AWS cloud infrastructure
+- Managed Kubernetes clusters for microservices deployment
+- Automated deployment pipelines using Jenkins and Terraform
+- Implemented monitoring and logging solutions
+
+DevOps Engineer | Enterprise Solutions | 2020 - 2022
+- Built CI/CD pipelines for multiple development teams
+- Managed Docker containers and orchestration
+- Automated infrastructure provisioning using Terraform
+- Implemented security best practices and compliance
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Colorado State University | 2014 - 2018
+
+CERTIFICATIONS
+AWS Certified DevOps Engineer Professional
+Certified Kubernetes Administrator (CKA)
+Azure DevOps Engineer Expert

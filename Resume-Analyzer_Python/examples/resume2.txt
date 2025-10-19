@@ -1,0 +1,35 @@
+Mike Johnson
+Frontend Developer
+mike.johnson@email.com | (555) 456-7890 | Austin, TX
+
+PROFESSIONAL SUMMARY
+Frontend developer with 4+ years of experience in React and JavaScript development. 
+Passionate about creating responsive and user-friendly web applications.
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, TypeScript, HTML, CSS
+Frameworks: React, Vue.js, Angular, Node.js
+Tools: Git, GitHub, Webpack, Babel, Figma
+Libraries: Redux, Material-UI, Bootstrap, Tailwind CSS
+Testing: Jest, Cypress, Enzyme
+
+WORK EXPERIENCE
+
+Frontend Developer | WebStudio Inc | 2022 - Present
+- Developed responsive web applications using React and TypeScript
+- Implemented state management using Redux
+- Collaborated with UX/UI designers using Figma
+- Optimized application performance and user experience
+
+Junior Frontend Developer | TechStart LLC | 2020 - 2022
+- Created interactive user interfaces using React
+- Worked with REST APIs and JSON data
+- Participated in code reviews and agile development
+
+EDUCATION
+Bachelor of Science in Web Development
+University of Texas | 2016 - 2020
+
+CERTIFICATIONS
+React Developer Certification
+Google Analytics Certified

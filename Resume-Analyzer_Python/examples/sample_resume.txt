@@ -1,0 +1,37 @@
+John Doe
+Software Engineer
+john.doe@email.com | (555) 123-4567 | San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 5+ years of experience in full-stack development. 
+Skilled in Python, JavaScript, React, and Node.js. Passionate about building scalable web applications.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, SQL
+Frameworks: React, Node.js, Express.js, Django, Flask
+Tools: Git, Docker, AWS, Jenkins, Jira
+Databases: PostgreSQL, MongoDB, Redis
+Other: RESTful APIs, Microservices, Agile/Scrum
+
+WORK EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2022 - Present
+- Developed and maintained web applications using React and Node.js
+- Built RESTful APIs using Python Django framework
+- Implemented CI/CD pipelines using Jenkins and Docker
+- Collaborated with cross-functional teams using Agile methodology
+- Improved application performance by 40% through optimization
+
+Software Engineer | StartupXYZ | 2020 - 2022
+- Created responsive web applications using React and JavaScript
+- Developed backend services using Python and Flask
+- Worked with PostgreSQL and MongoDB databases
+- Participated in code reviews and technical discussions
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2016 - 2020
+
+CERTIFICATIONS
+AWS Certified Developer Associate
+Certified Scrum Master (CSM)

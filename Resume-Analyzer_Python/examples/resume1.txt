@@ -1,0 +1,35 @@
+Jane Smith
+Senior Python Developer
+jane.smith@email.com | (555) 987-6543 | Seattle, WA
+
+PROFESSIONAL SUMMARY
+Senior Python developer with 7+ years of experience in backend development and data science. 
+Expert in Python, Django, Flask, and machine learning frameworks.
+
+TECHNICAL SKILLS
+Programming Languages: Python, SQL, R, JavaScript
+Frameworks: Django, Flask, FastAPI, React
+Tools: Git, Docker, AWS, Jenkins, Jira, PostgreSQL
+Databases: PostgreSQL, MongoDB, Redis
+Machine Learning: TensorFlow, PyTorch, Scikit-learn, Pandas
+
+WORK EXPERIENCE
+
+Senior Python Developer | DataTech Corp | 2021 - Present
+- Developed scalable APIs using Django and FastAPI
+- Built machine learning models using TensorFlow and PyTorch
+- Implemented CI/CD pipelines using Jenkins and Docker
+- Led team of 3 developers in agile environment
+
+Python Developer | Analytics Inc | 2019 - 2021
+- Created data processing pipelines using Python and Pandas
+- Developed REST APIs using Flask framework
+- Worked with PostgreSQL and MongoDB databases
+
+EDUCATION
+Master of Science in Computer Science
+Stanford University | 2017 - 2019
+
+CERTIFICATIONS
+AWS Certified Solutions Architect
+Google Cloud Professional Data Engineer
